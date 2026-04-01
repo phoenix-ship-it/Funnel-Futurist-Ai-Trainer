@@ -1,0 +1,7 @@
+{
+  "name": "Funnel Futurist Roleplay Trainer",
+  "description": "Voice-first AI sales roleplay trainer for Setters and Closers. Practice discovery, pitching, and objection handling with realistic feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
